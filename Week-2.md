@@ -1,5 +1,5 @@
 ## Day 1
-- Hangman 게임 구현에서 배운 내용
+- Hangman 게임 구현 과정에서 배운 내용
   - 파일 입출력(NIO)
     - 프로젝트의 디렉토리 출력하는 방법
     - readAllLines()를 호출할 경우, 예외 처리 필요(readFile()에서 사용)
