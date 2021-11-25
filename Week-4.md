@@ -143,7 +143,7 @@
 </details>
 
 ## Day 3
-- 그림판에서 게임(소코반)으로 변경하기로 결정
+- 그림판에서 게임(소코반)으로 변경 결정
   - [소코반 코드](https://github.com/janbodnar/Java-Sokoban-Game) 분석한 내용을 바탕으로 진행
 - 고려 사항
   - 설계
