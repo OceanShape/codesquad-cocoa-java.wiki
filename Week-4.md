@@ -143,5 +143,16 @@
 </details>
 
 ## Day 3
+- 그림판에서 게임(소코반)으로 변경하기로 결정
+  - [소코반 코드](https://github.com/janbodnar/Java-Sokoban-Game) 분석한 내용을 바탕으로 진행
+- 고려 사항
+  - 설계
+    - 씬을 나눠서 출력하는 방법
+    - 움직일 수 있는 오브젝트의 move()함수가 중복
+      - MoveableActor, UnMoveableActor로 분리
+      - 리소스 읽어들이는 리더를 별도 생성
+  - 게임 디자인
+    - [zelda 스프라이트](https://www.spriters-resource.com/nes/legendofzelda/)로 변경
+    - 게임 시작/플레이/종료별 씬 분리
 ## Day 4
 ## Day 5
