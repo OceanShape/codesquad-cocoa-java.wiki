@@ -155,4 +155,5 @@
     - [zelda 스프라이트](https://www.spriters-resource.com/nes/legendofzelda/)로 변경
     - 게임 시작/플레이/종료별 씬 분리
 ## Day 4
+- 수업 정리(보충 수업 끝나고 취합할 것)
 ## Day 5
